@@ -1,49 +1,25 @@
-# 沪港秋招情报 · 2026-12-20
+# 沪港秋招情报 · 2026-12-21
 
 ## 今日结论
-**发现 12 个高匹配新增岗位/招聘批次。**
+发现 7 个新增线索，但暂时没有达到高匹配阈值的岗位。
 
 ## 公司与新增职位
 | 公司 | 新职位/批次 | 地点 | 批次 | 届别 | 方向 | 截止 | 匹配分 | 核验 | 来源 |
 |---|---|---|---|---|---|---|---:|---|---|
-| 上海2027届秋招信息差｜校招公司名单·提前批·实习招聘企业库（每日更新） | [上海2027届秋招信息差｜校招公司名单·提前批·实习招聘企业库（每日更新） / AI简历姬](/go/v1/AczijDSRpd6maydY2AGV4aQpiK420ym1osPdgDABgNxaYuxMbDSB5wF7uYmceUQ3YxVuTe56plXz7QdiaaI11mGavb9lA3Vi47vs7ZrpcH2hwZ4CsLr8yHoWHAwzKYxzOBMFyFhotDhlZv5oa1LZEqq5FveQP0QhyO2deup4NKcTltjSm9XpOEK14LPmpDL4S3_Abd4xX7GM4phbSaX-vZoAOqZ-KQ_ZnwF0077CdLNJLb6lVv_Fxt_014uZVqbmMCLGJZkI) | 上海/北京 | 提前批 | 2027届 | 数据分析 | 待核验 | 78 | 搜索线索，需回官方核验 | 公共Web搜索-官网与提前批 |
-| GitHub - sherlockfrog/ | [GitHub - sherlockfrog/2027-campus-jobs-daily: 2027届秋招/春招/央国企/银行/大厂实习每日自动更新校招汇总表 · GitHub](/go/v1/AbZmxM6F13SgaydY2AED4fTkplpKGQgawZLwSSfLiB0kQgEJa0lVb826SvKNc2YiwGpMPkTKoVfqWt6NRl39QP3_usH_0psY0boPdEL83567TGIKMnlYn5GnX0ybQ_IAcACZS70m_Zfhtt_QckkaktUyNdBBbWz6k9AqsOJP4b3oYaYdFDs4TQHzHDP_o_sHcazm8HSnD2vdh-mNT_A4JgBYNQX9-O3mDg) | 上海/北京 | 秋招 | 2027届 | 数据分析 | 待核验 | 74 | 搜索线索，需回官方核验 | 公共Web搜索-官网与提前批 |
-| 上海嘉银金融科技股份有限公司 | [上海嘉银金融科技股份有限公司2027届秋招宣讲会_应届生求职网](/go/v1/AbZmxM6F13SgaydY2AED4fTkplpKGQgawZLwSSfLgd1PmSAGp5mCBq02_nm44yl95yx4VG8FA4DHyYODTnAo2GmILpl5m1WZZzKvk8QouXIb6U219tRKjK4WVzq-Oi7saZ69C3DsRFEHVS8qILc3E-kpQtxtTgGJK7tC4DC5xlQvGpCH30QpPdSI1tBK-LeTFKw_RhknB_h4Wine3P220XS0ZGDADQ) | 上海 | 秋招 | 2027届 | 数据分析/金融科技 | 待核验 | 74 | 搜索线索，需回官方核验 | 公共Web搜索-官网与提前批 |
-| 27届 | [27届秋招提前批大批量开启！互联网 / 央国企 / 金融 / 外企最新招聘信息整理 - 知乎](/go/v1/AczijDSRpd6maydY2AGV4aQpiK420ym1osPdgDABiXIGM0jUQclZ7cqM-XvyeV-mZgYccwx4CkKSXso_o91Z40zvS-HuqWJji87M8iS8ZrBf5ZVpSVuQfUBlSQGvloysVYcQDfAoZKIrnSmmPlAV_tB-R1xgAqOGFtAWc_iXGjYVvzTB4a0VO8wv755I59f8ZiwSLNdHqP3Dbi2DohNUTraTBg) | 上海/深圳 | 提前批 | 待识别 | 其他 | 待核验 | 66 | 搜索线索，需回官方核验 | 公共Web搜索-官网与提前批 |
-| GitHub - jinliqiuzhi/ | [GitHub - jinliqiuzhi/2027-Data-Internship: 2027 数据实习岗位清单，每日自动更新 / 锦鲤求职 · GitHub](/go/v1/AczijDSRpd6maydY2AGV4aQpiK420ym1osPdgDABjDyB2VL_YAAFo9Q0PZ_4px13gWlcyNTiqgx9G9FoDHHcTccJh1oy4OenMTNM1Dznl4yHlGPtkeyZEp1OB6-rjusOUftjQMOuFihCu2yJ6I9gRU2fBAEMpXWhnZk_MKBJ9EbfWynoeZtaMvFk2mVSwXk3O41XW57ortwFi9-CWzymPz7HPOozDQ) | 上海 | 待识别 | 待识别 | 数据分析 | 待核验 | 66 | 搜索线索，需回官方核验 | 公共Web搜索-官网与提前批 |
-| 实习生招聘 - 小红书校园招聘 | [实习生招聘 - 小红书校园招聘](https://job.xiaohongshu.com/campus/intern/position/21785) | 上海 | 待识别 | 待识别 | AI/Agent | 待核验 | 66 | 搜索线索，需回官方核验 | 公共Web搜索-官网与提前批 |
-| BlackRock hiring [Closing Soon!] | [BlackRock hiring [Closing Soon!] 2027 Full-Time Graduate ...](https://www.linkedin.com/jobs/view/2027-full-time-graduate-analyst-program-–-fintech-platform-aladdin-data-at-blackrock-4457748013) | 待识别 | 待识别 | 待识别 | 风控策略/数据分析 | 待核验 | 63 | 搜索线索，需回官方核验 | 公共Web搜索-官网与提前批 |
-| 合思2027届校招投递指南：简历准备与岗位解析_HI简历 | [合思2027届校招投递指南：简历准备与岗位解析_HI简历](/go/v1/AczijDSRpd6maydY2AGV4aQpiK420ym1osPdgDABkcHfk2jcacotoJDD-QulNx_X03GKLO-M1TCb7IV_3fn40H-lM8z7q5OagwagmWS4ViZufL81O1211Zf4xSs5ypIvv_8sAMUuB5qLhIK8LuT3fmx3j5SeRXR7yATbOuMD8lXWXpeZdIyKlwlwhGm7Y74OpCBG1DYybTxAbBVRP_N0qviR2zoZV3QXd90mqTYC) | 待识别 | 待识别 | 2027届 | 支付产品/产品经理/AI/Agent | 待核验 | 63 | 搜索线索，需回官方核验 | 公共Web搜索-官网与提前批 |
-| GitHub - sherlockfrog/ | [GitHub - sherlockfrog/2027-campus-jobs-daily: 2027届秋招/春招/央国企/银行/大厂实习每日自动更新校招汇总表 · GitHub](/go/v1/AczijDSRpd6maydY2AGV4aQpiK420ym1osPdgDABh1wls7YP21P90pDctfw1un6wemMvIG7hmmGAfMjm-PidgbevMu0lIQO_bva4T2DvxG3Cms8U2v-v_LVe7RJqPX-PsEq058XzbFVVch71jOLqIOBhJqXvsj-9jF5kRMQIMsuNcd9O3Vkb8oFEBKy_KaIXj9TgSix6aEvQD9to_1_6I2xkJJcHiZzdCA) | 上海/北京 | 秋招 | 2027届 | 金融科技 | 待核验 | 62 | 搜索线索，需回官方核验 | 公共Web搜索-官网与提前批 |
-| 中金所数据有限公司 | [中金所数据有限公司招聘：2027届校园招聘（秋招）｜数字化开发岗等多个岗位｜岗来](/go/v1/AbZmxM6F13SgaydY2AED4fTkplpKGQgawZLwSSfLit8zzzmaYKmSsFwgqwYdBFaqtMhqYt08eCaAZ7U6_IT8v-sq-arXPAg_pu4EQB1BGaZ1s4bHKwX80SNYfqIGV62LuPR_zJC3eIJyNm8zSLKgSrhC1wWFjXwJBwOuBxwpym8PVSmVcGw1Qt-47YsEJPRrlAk9_fZxHXLihdiCv2TXT7PvBHNUWqJWPrfvQihWNbI3QAw) | 上海 | 秋招 | 2027届 | 其他 | 待核验 | 62 | 搜索线索，需回官方核验 | 公共Web搜索-官网与提前批 |
-| 2027 APAC Graduate Programme – RISK – Ho | [2027 APAC Graduate Programme – RISK – Hong Kong - CIB Early Career](/go/v1/AaJzKNH1e-JfaydY2AGUc7n87osZb1Rem8wjCyLJhErlgHznSqKefcI1T58lgEBp0kYLHbrOWRUSQli8IsoWX9end95XbcnljblyzelJiNTonsHksKBnkAzb9LP5UPZOxHMocJwwyhXg1hvukyHTz-gerzZN38Ka-nykYD3JkQKCmCMtaD32dcZ5LKX8A4gq2D5kMuQsXhOL__BTyPSJtjLDfuNmrzurtMoFzgAsxQ7itrjpAGzFPmARu4CCPm5B9c0B) | 香港 | 秋招 | 待识别 | 其他 | 待核验 | 57 | 搜索线索，需回官方核验 | 公共Web搜索-官网与提前批 |
-| Job offer | [Job offer 2027 APAC Graduate Programme – RISK – Hong Kong - BNP Paribas](/go/v1/AaJzKNH1e-JfaydY2AGUc7n87osZb1Rem8wjCyLJgIJlC949PA_jWEppa14t30sZdodF3kq1OLsxDLrThr86Lbt82Ccnxb1ZSdOlS4THr-uqg8CPJaY7yafLnoQWiQ-NXZ3kxx1GFFdJoT0F3x6s40Pb3JfZ8913LS6GkUODhCEV9H_uDjqiUmyR4hU3Y2gWLbMuNZeSKY1kVVO6Tv7A-OKRmK-18z1zVIqAAg1PLRj7yPp5Xk_UEsz9ivtTy9CAScGTo0KfOmZGSe0N) | 香港 | 秋招 | 待识别 | 其他 | 待核验 | 57 | 搜索线索，需回官方核验 | 公共Web搜索-官网与提前批 |
-| 27届毕业生 | [27届毕业生，2027届校招已开始_招聘_岗位_核心](/go/v1/AczijDSRpd6maydY2AGV4aQpiK420ym1osPdgDABhHGV7nf09DjF3rCo_wYbKwjsbmws0nhayiktiwGCgnz2JuzYhnBl8UApG3NBp_GcesI3yzbSoFKoe9PyaDSkkToBT63aOt9Qc6PWsySjDv2xCgoRFO3wwPCYiOYhiB9QjnP_oAPl7zUGpFxCbRqtHcdZdP7ohGNl-lphK_Sz6w8) | 上海/北京 | 待识别 | 2027届 | 其他 | 待核验 | 54 | 搜索线索，需回官方核验 | 公共Web搜索-官网与提前批 |
-| 2026 秋招复盘，2027 届数据分析师校招完整备战方案-CSDN博客 | [2026 秋招复盘，2027 届数据分析师校招完整备战方案-CSDN博客](/go/v1/AbZmxM6F13SgaydY2AED4fTkplpKGQgawZLwSSfLhoy_yb0ZwNQjha_3flStpoLoI6UDqYR37z0ESbo9Q82TdxVwKJpyyga0B3gxjfyMV109VsrpB4sghgTEYDbXnYSSTmXdC4AOIFSAe-qTjsJ7qNkje7r_iYxbi1K_AOO-5VV8ieV2h4g79y3OgdAQIJuZZtvtnkoPYSdsx9MR3f94PGsNBE2y3MCR1IEYK2AH) | 待识别 | 秋招 | 待识别 | 数据分析 | 待核验 | 49 | 搜索线索，需回官方核验 | 公共Web搜索-官网与提前批 |
-| 2027秋招| 银行金融数据岗：大行、城农商行、科技子公司、保险怎么选？-CDA | [2027秋招/ 银行金融数据岗：大行、城农商行、科技子公司、保险怎么选？-CDA数据分析师官网](/go/v1/AbZmxM6F13SgaydY2AED4fTkplpKGQgawZLwSSfLg6VTpn586fA2zaJQ1CiXx9rT1ycpBrDkeQ9KyWEvC-qfhDKCdn87BNh1Ze_G8chW8GjxC_exK1W1jsAi-lrdrW46TLmmPMwbUYOCo6dHp46VpT40hdhfu8sQYRIcd1aKlFjIsEitEPdTrbTZFdNXqNLPgn4ckpBB_P8L) | 待识别 | 秋招 | 待识别 | 数据分析/金融科技 | 待核验 | 49 | 搜索线索，需回官方核验 | 公共Web搜索-官网与提前批 |
-| Compliance Fresh Graduate Jobs in Hong Kong - Oct | [Compliance Fresh Graduate Jobs in Hong Kong - Oct 2026 / Jobsdb](/go/v1/AaJzKNH1e-JfaydY2AGUc7n87osZb1Rem8wjCyLJgzJ5lstHLm9pCYXPGR2LYSXF8da2vj2UgvcSBRmSJzzov219mBAeFXEUr-VNT0J5lBCdgNzncXNfcf9soMRBhCXwDXkYqmpVhSwbky7Z4Oiv1TIWq0sH7BKwRFrqnWKpFiLxEfU5Pt5-9w2TLdMTF_SsU-wR6pqrj9C2pmCBCO71YeD6l1oYOAM) | 香港 | 待识别 | 待识别 | 其他 | 待核验 | 49 | 搜索线索，需回官方核验 | 公共Web搜索-官网与提前批 |
-| Fintech Graduate Jobs in Hong Kong - Sep | [Fintech Graduate Jobs in Hong Kong - Sep 2026 / Jobsdb](/go/v1/AaJzKNH1e-JfaydY2AGUc7n87osZb1Rem8wjCyLJgma1imUKA-bOd8JUEldWMUs4Swvi1sVYfFZPC_Axn2dXcMzC3ErUw4ytT41oo_E-MpM6kxTFqT07YMJDA2ycLwaKPO9uiFbMS6Yt4GWg77P1HICsdxpBqcCto_0QM0xumEnJNpu9keuLEFsJcbzG9Iz6rzOrrL3MWf2EQwz2ugQ) | 香港 | 待识别 | 2027届 | 金融科技 | 待核验 | 49 | 搜索线索，需回官方核验 | 公共Web搜索-官网与提前批 |
-| 冲刺金融风险分析师岗 | [冲刺金融风险分析师岗，2027届秋招需要准备什么 - 今日头条](/go/v1/AbZmxM6F13SgaydY2AED4fTkplpKGQgawZLwSSfLgLLFrEcleibzBWzEu0mvOIsZvZOZ8AVK177vqc-t_6Po254HcP1HNkOpQwsTmCufk2cUAZT5sFKOZzkmDdyYsyGywTGSI41T0x7xVVOibeBSbYa3JXJl0NP2EiUIPIjxPhEmf-t-odkrTOlZ_F2XPS4m0W-cyAodoRl9ybE82yoH39OMmO20Gh9th8V-XS9zNZSHlXYzN9PuIwQ) | 待识别 | 秋招 | 2027届 | 数据分析 | 待核验 | 49 | 搜索线索，需回官方核验 | 公共Web搜索-官网与提前批 |
-| 金融街证券 | [金融街证券2027届秋招岗位与投递指南_HI简历](/go/v1/AbZmxM6F13SgaydY2AED4fTkplpKGQgawZLwSSfLjvkp4kg_VZhauA8m3zjsPjknSYHGeDskp1VZNW8PX1SRGOWm8P3HyNZoxAEjiXomdmSBlKlYQEj7r6erRN2LnsxVFnzjf_Q0Wy5PF0_FrbNq0xtYdKs_FNhh8H1pSHCdTd5dYpbJf_VHGU6C0bGhu9ZFqg-3Dg9dg0chiLF224SB5np5iCj2KT_K9ECnOR8L) | 待识别 | 秋招 | 2027届 | 数据分析 | 待核验 | 49 | 搜索线索，需回官方核验 | 公共Web搜索-官网与提前批 |
-| 银行 2027 秋招开启 金融科技人才成争抢焦点 | [银行 2027 秋招开启 金融科技人才成争抢焦点](/go/v1/AbZmxM6F13SgaydY2AED4fTkplpKGQgawZLwSSfLh0xMtRjXKYjytDrWt-TITwE2mQ0nd_EQhM3R5R2bZN46xae-y_wB038JKP_OyW_uXerlTxmF8lR-QRgMnnxZzTzeqzKz6mksAFHlk0rHxPTJ9RK16b9WWW5qWPNTVmaUD6E5JWSsix9B5rUq059Hy18aqkuzAmKMwn4gypDWesJwk99QFGY_jz8rt8WKiAk) | 待识别 | 秋招 | 待识别 | 数据分析/金融科技 | 待核验 | 49 | 搜索线索，需回官方核验 | 公共Web搜索-官网与提前批 |
-| 中国银行股份有限公司 | [中国银行股份有限公司2027年全球校园招聘公告](/go/v1/AczijDSRpd6maydY2AGV4aQpiK420ym1osPdgDABiLdDFWgsFyaRFNA_bPtIqySV2Q2maGsnb1rrPenJiptB7dL4CucJcK2DXeWZOCuufFEWSwuTQ_1KfULtTAGQiUzExnRG82mIUWj9kbWDY9VpT3iRjeFqZXK4PGHxT2EEpWJysTSfJGvaJajl9GtqNb5EsVFWHmvp--5ZcolyZKX9azIMyGUCXJOV-tw8L5WJfiEA) | 北京 | 待识别 | 待识别 | 数据分析 | 待核验 | 43 | 搜索线索，需回官方核验 | 公共Web搜索-官网与提前批 |
-| 27届 | [27届秋招提前批已经开抢：互联网大厂、央国企、外企、金融岗位集中开放 - 霍格沃兹测试开发学社 - 博客园](/go/v1/AczijDSRpd6maydY2AGV4aQpiK420ym1osPdgDABks-5pfY5_5nR00erjG2nDHLhNb0dpodeWbByWA3mmd0vf4GpoeyA3nYFLD22siZAPQY-u7prRHvXVIs_aFKxwi6ial6JMqEvxgTGoxHPxHwbylwEL88Tyr78LKFtvmiFv-NSCnhui8iD01yL2bnbYM5o9oxFpljxXSZGV5SXnQI) | 待识别 | 提前批 | 2027届 | 其他 | 待核验 | 41 | 搜索线索，需回官方核验 | 公共Web搜索-官网与提前批 |
-| Postgraduate Diploma in FinTech and Legal Regulations (CEF) - HKU SPACE: FinTech | [Postgraduate Diploma in FinTech and Legal Regulations (CEF) - HKU SPACE: FinTech and Financial Analytics, Professional Law Courses courses](/go/v1/AaJzKNH1e-JfaydY2AGUc7n87osZb1Rem8wjCyLJgS18pDmXVeiNs3ySsxWzC7LYDB_aYEunlzElV6eepyUIOWdwU50vCE6HGQUa2VvJXdm3aJ-WSkdXNIw9UF7svIc_03xx2ofWuDqXLnL_7p1PMjigNZ97dGNUvVlFIF0X54uZxTwJx2eNXkIqRhhCDPEUvT5OjVk0Ocpj4QMhO4vRXOKkkLiUYsxkx4nA6seewoYJNKhflcJ7DtfXODIA) | 待识别 | 待识别 | 待识别 | 数据分析/金融科技 | 待核验 | 41 | 搜索线索，需回官方核验 | 公共Web搜索-官网与提前批 |
-| Postgraduate Diploma in FinTech and Legal Regulations - HKU SPACE: FinTech and F | [Postgraduate Diploma in FinTech and Legal Regulations - HKU SPACE: FinTech and Financial Analytics courses](/go/v1/AaJzKNH1e-JfaydY2AGUc7n87osZb1Rem8wjCyLJhRPbECQiFW0Q20-xQi8dOeWMMP-43VsyPf4dZL0rQuvKFnL0948iticvrda_gCM364YJ9iwX5pkAG5URKPfRXgFekpN_ogEIkbo7h9cQK-sAf-oeWc3yWYJAkSVhe1FNcHp_QOm0oWV2rSOI8LeN7ukR5L5pl9HyjVz6C8qYdOdBDAmDDJswF5nAkBJdtRA9cqlaS0UgR_ITsusJPr-R53blMAV9yvkK) | 待识别 | 待识别 | 待识别 | 数据分析/金融科技 | 待核验 | 41 | 搜索线索，需回官方核验 | 公共Web搜索-官网与提前批 |
-| 华泰证券 | [华泰证券2027届校招启动｜提前批+国际管培+金融科技，三个专场一次说清_金融_霍格沃兹测试开发学社-AtomGit开源社区](/go/v1/AczijDSRpd6maydY2AGV4aQpiK420ym1osPdgDABgw7C5XVxkEvhiirnlPfU21Wkr-EHAgWbqkEPgzSaiHVHvVhDlXwQylIxCxVDiJi5hNHFFgcaqJmHuPjqB-AiGFaLQYwxCOI4_aqv8xv28w1rqk9DblBGDaVns5wozafWO0rDLoSGVVlFkIW-L2V1f4gu36dCiU-bzyT96tctS0EettUVg1TmcUdLBw) | 待识别 | 提前批 | 2027届 | 金融科技 | 待核验 | 41 | 搜索线索，需回官方核验 | 公共Web搜索-官网与提前批 |
-| 岗位汇总 | [岗位汇总丨2027届秋招正式批开始打响！速抢首发offer！ - 粤TV](/go/v1/AczijDSRpd6maydY2AGV4aQpiK420ym1osPdgDABj0K-hWyZOS7IKh6jjN-baMdTLUvgc5MHXUF8qcW7-T9vu5aSE31kECT4uwoLfHJMXHuBqXO3lHtgUeyhMSNYos-1I6p5zzi5rFuRpKz3R_SmuIq-8pf4yymtBMkdMDHOkn_R12kdv8SVYeIraBp3qqwoq3DK3W6oJlPrdhLDledx8wEzNUMdJ1lR2G0HmgeKE6AL) | 待识别 | 提前批 | 2027届 | 其他 | 待核验 | 41 | 搜索线索，需回官方核验 | 公共Web搜索-官网与提前批 |
-| 2027秋招企业汇总表/校招企业汇总表-最新2027校园招聘信息汇总表_第 28 | [2027秋招企业汇总表/校招企业汇总表-最新2027校园招聘信息汇总表_第 283 页_offer多多](/go/v1/AczijDSRpd6maydY2AGV4aQpiK420ym1osPdgDABij0bq5FYAcoTyMARd_xN1oM9JvdB1AN3ASuU-J_PqQl6iK7AfofYjziZebRjbqzuyx8jOgJJy6SGRjYxPx096IMAPd9I2KZLUXGzPV_goT7ORiuQ6A_-GtFk28Esd0n-Ij9TNxLEjWOLHJfM9TW1fvXJdf5ZVA8H) | 北京 | 秋招 | 2027届 | 其他 | 待核验 | 39 | 搜索线索，需回官方核验 | 公共Web搜索-官网与提前批 |
-| 2027秋招/春招信息汇总｜最新最全校招岗位，涵盖国企、央企、互联网、银行等行业 | [2027秋招/春招信息汇总｜最新最全校招岗位，涵盖国企、央企、互联网、银行等行业招聘岗位 - OfferStar AI](/go/v1/AczijDSRpd6maydY2AGV4aQpiK420ym1osPdgDABhvXsJ2808EJOZcuAxLp6G6evkf0L0ZNBNru1wAOTp27lBeqR8AaoFvSaxi3rN75gsXZCqPMNND8rA6FtGy82AE2_uJ0hctSmXlOzLCDbNday-kEt-WmohjtW2DacFOZC7VxVUO9iBsTIerLCGdQGBi61cihFcu8eBg) | 待识别 | 秋招 | 2027届 | 其他 | 待核验 | 37 | 搜索线索，需回官方核验 | 公共Web搜索-官网与提前批 |
+| HashKey Group | [Analyst Coverage](https://group.hashkey.com/en/investor-relations/#coverage) | 待识别 | 待识别 | 待识别 | 其他 | 待核验 | 43 | 官方页面待详情核验 | 公司池官方招聘页轮询/HashKey Group |
+| HashKey Group | [English 繁體中文](https://group.hashkey.com/zh/careers/) | 待识别 | 待识别 | 待识别 | 其他 | 待核验 | 43 | 官方页面待详情核验 | 公司池官方招聘页轮询/HashKey Group |
+| HashKey Group | [Experienced Professionals](https://group.hashkey.com/en/careers/roles/?type=1) | 待识别 | 待识别 | 待识别 | 其他 | 待核验 | 43 | 官方页面待详情核验 | 公司池官方招聘页轮询/HashKey Group |
+| HashKey Group | [Internship Programmes](https://group.hashkey.com/en/careers/roles/?type=3) | 待识别 | 待识别 | 待识别 | 其他 | 待核验 | 43 | 官方页面待详情核验 | 公司池官方招聘页轮询/HashKey Group |
+| HashKey Group | [Management Trainee Programme](https://group.hashkey.com/en/careers/roles/?search=Management+Trainee) | 待识别 | 待识别 | 待识别 | 其他 | 待核验 | 43 | 官方页面待详情核验 | 公司池官方招聘页轮询/HashKey Group |
+| HashKey Group | [View Open Roles](https://group.hashkey.com/en/careers/roles/) | 待识别 | 待识别 | 待识别 | 其他 | 待核验 | 43 | 官方页面待详情核验 | 公司池官方招聘页轮询/HashKey Group |
+| HashKey Group | [View Opportunities](https://group.hashkey.com/en/careers/roles/?location=Hong+Kong) | 待识别 | 待识别 | 待识别 | 其他 | 待核验 | 43 | 官方页面待详情核验 | 公司池官方招聘页轮询/HashKey Group |
 
 ## 当前开放/待核验岗位（按匹配分）
 | 公司 | 职位/批次 | 地点 | 方向 | 匹配分 | 状态 |
 |---|---|---|---|---:|---|
 | 上海农商银行 | [2027届暑期实习生招聘](https://www.gzw.sh.gov.cn/shgzw_xxgk_cqzp/20260519/b53bdd320a214cbe9dded8d485b0702a.html) | 上海 | 金融科技/风控策略 | 98 | 官方公告；报名是否仍开放待核验 |
 | 上海建科咨询集团 | [暑期实习暨2027届秋招提前批次](https://www.gzw.sh.gov.cn/shgzw_xxgk_cqzp/20260525/aaaf1e33b4c042e087b15f638400ccd8.html) | 上海 | 数据分析/产品经理 | 82 | 官方公告；具体岗位与当前截止状态待核验 |
-| 上海2027届秋招信息差｜校招公司名单·提前批·实习招聘企业库（每日更新） | [上海2027届秋招信息差｜校招公司名单·提前批·实习招聘企业库（每日更新） / AI简历姬](/go/v1/AczijDSRpd6maydY2AGV4aQpiK420ym1osPdgDABgNxaYuxMbDSB5wF7uYmceUQ3YxVuTe56plXz7QdiaaI11mGavb9lA3Vi47vs7ZrpcH2hwZ4CsLr8yHoWHAwzKYxzOBMFyFhotDhlZv5oa1LZEqq5FveQP0QhyO2deup4NKcTltjSm9XpOEK14LPmpDL4S3_Abd4xX7GM4phbSaX-vZoAOqZ-KQ_ZnwF0077CdLNJLb6lVv_Fxt_014uZVqbmMCLGJZkI) | 上海/北京 | 数据分析 | 78 | 搜索线索，需回官方核验 |
 | 拼多多集团 | [合规运营管培生（2027届提前批）](https://careers.pddglobalhr.com/campus) | 上海 | 合规/AML | 78 | 批次和截止日期已核验；具体JD回官网确认 |
-| GitHub - sherlockfrog/ | [GitHub - sherlockfrog/2027-campus-jobs-daily: 2027届秋招/春招/央国企/银行/大厂实习每日自动更新校招汇总表 · GitHub](/go/v1/AbZmxM6F13SgaydY2AED4fTkplpKGQgawZLwSSfLiB0kQgEJa0lVb826SvKNc2YiwGpMPkTKoVfqWt6NRl39QP3_usH_0psY0boPdEL83567TGIKMnlYn5GnX0ybQ_IAcACZS70m_Zfhtt_QckkaktUyNdBBbWz6k9AqsOJP4b3oYaYdFDs4TQHzHDP_o_sHcazm8HSnD2vdh-mNT_A4JgBYNQX9-O3mDg) | 上海/北京 | 数据分析 | 74 | 搜索线索，需回官方核验 |
-| 上海嘉银金融科技股份有限公司 | [上海嘉银金融科技股份有限公司2027届秋招宣讲会_应届生求职网](/go/v1/AbZmxM6F13SgaydY2AED4fTkplpKGQgawZLwSSfLgd1PmSAGp5mCBq02_nm44yl95yx4VG8FA4DHyYODTnAo2GmILpl5m1WZZzKvk8QouXIb6U219tRKjK4WVzq-Oi7saZ69C3DsRFEHVS8qILc3E-kpQtxtTgGJK7tC4DC5xlQvGpCH30QpPdSI1tBK-LeTFKw_RhknB_h4Wine3P220XS0ZGDADQ) | 上海 | 数据分析/金融科技 | 74 | 搜索线索，需回官方核验 |
 | 拼多多集团 | [数据分析师（2027届提前批）](https://careers.pddglobalhr.com/campus) | 上海 | 数据分析 | 68 | 批次和截止日期已核验；具体JD回官网确认 |
 | Coinbase | [Analyst II, Treasury Operations](https://www.coinbase.com/careers/positions/8360494?gh_jid=8360494) | Remote - USA | 合规/AML/AI/Agent | 67 | 官方ATS |
 | Coinbase | [Analyst, Privacy (Privacy Assessments)](https://www.coinbase.com/careers/positions/8281622?gh_jid=8281622) | Remote - USA | 合规/AML/AI/Agent | 67 | 官方ATS |
@@ -74,15 +50,8 @@
 | Coinbase | [Sr. Staff Technical Risk Architect, Unified Trading](https://www.coinbase.com/careers/positions/8144776?gh_jid=8144776) | Remote - USA | 清算/基础设施/AI/Agent | 67 | 官方ATS |
 | Coinbase | [Staff Product Manager, Social Support ](https://www.coinbase.com/careers/positions/8031207?gh_jid=8031207) | Remote - USA | 合规/AML/数据分析/产品经理 | 67 | 官方ATS |
 | Coinbase | [Tax Information Reporting Intern](https://www.coinbase.com/careers/positions/8221241?gh_jid=8221241) | Hybrid - New York, NY | 合规/AML/数据分析/AI/Agent | 67 | 官方ATS |
-| 27届 | [27届秋招提前批大批量开启！互联网 / 央国企 / 金融 / 外企最新招聘信息整理 - 知乎](/go/v1/AczijDSRpd6maydY2AGV4aQpiK420ym1osPdgDABiXIGM0jUQclZ7cqM-XvyeV-mZgYccwx4CkKSXso_o91Z40zvS-HuqWJji87M8iS8ZrBf5ZVpSVuQfUBlSQGvloysVYcQDfAoZKIrnSmmPlAV_tB-R1xgAqOGFtAWc_iXGjYVvzTB4a0VO8wv755I59f8ZiwSLNdHqP3Dbi2DohNUTraTBg) | 上海/深圳 | 其他 | 66 | 搜索线索，需回官方核验 |
-| GitHub - jinliqiuzhi/ | [GitHub - jinliqiuzhi/2027-Data-Internship: 2027 数据实习岗位清单，每日自动更新 / 锦鲤求职 · GitHub](/go/v1/AczijDSRpd6maydY2AGV4aQpiK420ym1osPdgDABjDyB2VL_YAAFo9Q0PZ_4px13gWlcyNTiqgx9G9FoDHHcTccJh1oy4OenMTNM1Dznl4yHlGPtkeyZEp1OB6-rjusOUftjQMOuFihCu2yJ6I9gRU2fBAEMpXWhnZk_MKBJ9EbfWynoeZtaMvFk2mVSwXk3O41XW57ortwFi9-CWzymPz7HPOozDQ) | 上海 | 数据分析 | 66 | 搜索线索，需回官方核验 |
-| 实习生招聘 - 小红书校园招聘 | [实习生招聘 - 小红书校园招聘](https://job.xiaohongshu.com/campus/intern/position/21785) | 上海 | AI/Agent | 66 | 搜索线索，需回官方核验 |
 | 连连数字/连连国际 | [合规资质](https://global.lianlianpay.com/company/compliance) | 待识别 | 合规/AML | 65 | 官方页面待详情核验 |
 | 字节跳动 | [AI产品经理早鸟通道（2027届）](https://www.chaojijianli.com/xiaozhao/autumn-recruit-ai-early-batch-11585-6f03a5/) | 上海 | 产品经理 | 64 | 聚合线索；必须回字节校招官网核验 |
-| BlackRock hiring [Closing Soon!] | [BlackRock hiring [Closing Soon!] 2027 Full-Time Graduate ...](https://www.linkedin.com/jobs/view/2027-full-time-graduate-analyst-program-–-fintech-platform-aladdin-data-at-blackrock-4457748013) | 待识别 | 风控策略/数据分析 | 63 | 搜索线索，需回官方核验 |
-| 合思2027届校招投递指南：简历准备与岗位解析_HI简历 | [合思2027届校招投递指南：简历准备与岗位解析_HI简历](/go/v1/AczijDSRpd6maydY2AGV4aQpiK420ym1osPdgDABkcHfk2jcacotoJDD-QulNx_X03GKLO-M1TCb7IV_3fn40H-lM8z7q5OagwagmWS4ViZufL81O1211Zf4xSs5ypIvv_8sAMUuB5qLhIK8LuT3fmx3j5SeRXR7yATbOuMD8lXWXpeZdIyKlwlwhGm7Y74OpCBG1DYybTxAbBVRP_N0qviR2zoZV3QXd90mqTYC) | 待识别 | 支付产品/产品经理/AI/Agent | 63 | 搜索线索，需回官方核验 |
-| GitHub - sherlockfrog/ | [GitHub - sherlockfrog/2027-campus-jobs-daily: 2027届秋招/春招/央国企/银行/大厂实习每日自动更新校招汇总表 · GitHub](/go/v1/AczijDSRpd6maydY2AGV4aQpiK420ym1osPdgDABh1wls7YP21P90pDctfw1un6wemMvIG7hmmGAfMjm-PidgbevMu0lIQO_bva4T2DvxG3Cms8U2v-v_LVe7RJqPX-PsEq058XzbFVVch71jOLqIOBhJqXvsj-9jF5kRMQIMsuNcd9O3Vkb8oFEBKy_KaIXj9TgSix6aEvQD9to_1_6I2xkJJcHiZzdCA) | 上海/北京 | 金融科技 | 62 | 搜索线索，需回官方核验 |
-| 中金所数据有限公司 | [中金所数据有限公司招聘：2027届校园招聘（秋招）｜数字化开发岗等多个岗位｜岗来](/go/v1/AbZmxM6F13SgaydY2AED4fTkplpKGQgawZLwSSfLit8zzzmaYKmSsFwgqwYdBFaqtMhqYt08eCaAZ7U6_IT8v-sq-arXPAg_pu4EQB1BGaZ1s4bHKwX80SNYfqIGV62LuPR_zJC3eIJyNm8zSLKgSrhC1wWFjXwJBwOuBxwpym8PVSmVcGw1Qt-47YsEJPRrlAk9_fZxHXLihdiCv2TXT7PvBHNUWqJWPrfvQihWNbI3QAw) | 上海 | 其他 | 62 | 搜索线索，需回官方核验 |
 | >国企 | [>国企招聘](https://www.gzw.sh.gov.cn/shgzw_xxgk_cqzp/index.html) | 上海 | 其他 | 58 | 官方页面待详情核验 |
 | • “骐骥秋实”上海国资国企 | [• “骐骥秋实”上海国资国企2027届高校毕业生校园招聘正式启动！](https://www.gzw.sh.gov.cn/shgzw_xxgk_cqzp/20260928/09a41773660b4173a2274afc4865342d.html) | 上海 | 其他 | 58 | 官方页面待详情核验 |
 | • 上海交易集团 | [• 上海交易集团2027届校园招聘启动](https://www.gzw.sh.gov.cn/shgzw_xxgk_cqzp/20260930/302bbf482c784c10a728c69c0e429c6f.html) | 上海 | 其他 | 58 | 官方页面待详情核验 |
@@ -95,43 +64,43 @@
 | • 申迪集团 | [• 申迪集团2027届秋季校园招聘启动](https://www.gzw.sh.gov.cn/shgzw_xxgk_cqzp/20261015/ca95891f765b468cad460a89ddcc8335.html) | 上海 | 其他 | 58 | 官方页面待详情核验 |
 | • 百联股份 | [• 百联股份2027届校园招聘启动](https://www.gzw.sh.gov.cn/shgzw_xxgk_cqzp/20260928/9b6cfb42022744aca1e8fff43b5687e1.html) | 上海 | 其他 | 58 | 官方页面待详情核验 |
 | • 锦江国际集团 | [• 锦江国际集团2027届校园招聘启动](https://www.gzw.sh.gov.cn/shgzw_xxgk_cqzp/20260920/61090291975a47489f04a4ff03d6151d.html) | 上海 | 其他 | 58 | 官方页面待详情核验 |
-| 上海国盛集团 | [• “骐骥秋实”上海国资国企2027届高校毕业生校园招聘正式启动！](https://www.gzw.sh.gov.cn/shgzw_xxgk_cqzp/20260928/09a41773660b4173a2274afc4865342d.html) | 上海 | 其他 | 58 | 官方页面待详情核验 |
-| 上海国盛集团 | [• 上海交易集团2027届校园招聘启动](https://www.gzw.sh.gov.cn/shgzw_xxgk_cqzp/20260930/302bbf482c784c10a728c69c0e429c6f.html) | 上海 | 其他 | 58 | 官方页面待详情核验 |
-| 上海国盛集团 | [• 上海国茂控股有限公司社会招聘启动](https://www.gzw.sh.gov.cn/shgzw_xxgk_cqzp/20261109/adad2bdfbccc42618ddf284ff1f466d8.html) | 上海 | 其他 | 58 | 官方页面待详情核验 |
-| 上海国盛集团 | [• 上海城投集团2027年招聘正式启动](https://www.gzw.sh.gov.cn/shgzw_xxgk_cqzp/20261021/ad91813c97e348c6857ca35d0b375eb9.html) | 上海 | 其他 | 58 | 官方页面待详情核验 |
-| 上海国盛集团 | [• 上海航运交易所面向社会公开招聘](https://www.gzw.sh.gov.cn/shgzw_xxgk_cqzp/20261015/c8c5898d9d2842b2aeb6f116aa921e6c.html) | 上海 | 其他 | 58 | 官方页面待详情核验 |
-| 上海国盛集团 | [• 上海银行2027届校园招聘启动](https://www.gzw.sh.gov.cn/shgzw_xxgk_cqzp/20260923/e103427cc6554ce6b2be0ea7b0c87260.html) | 上海 | 其他 | 58 | 官方页面待详情核验 |
-| 上海国茂控股 | [• “骐骥秋实”上海国资国企2027届高校毕业生校园招聘正式启动！](https://www.gzw.sh.gov.cn/shgzw_xxgk_cqzp/20260928/09a41773660b4173a2274afc4865342d.html) | 上海 | 其他 | 58 | 官方页面待详情核验 |
-| 上海国茂控股 | [• 上海交易集团2027届校园招聘启动](https://www.gzw.sh.gov.cn/shgzw_xxgk_cqzp/20260930/302bbf482c784c10a728c69c0e429c6f.html) | 上海 | 其他 | 58 | 官方页面待详情核验 |
 | 上海国茂控股 | [• 上海国茂控股有限公司社会招聘启动](https://www.gzw.sh.gov.cn/shgzw_xxgk_cqzp/20261109/adad2bdfbccc42618ddf284ff1f466d8.html) | 上海 | 其他 | 58 | 官方页面待详情核验 |
-| 上海国茂控股 | [• 上海城投集团2027年招聘正式启动](https://www.gzw.sh.gov.cn/shgzw_xxgk_cqzp/20261021/ad91813c97e348c6857ca35d0b375eb9.html) | 上海 | 其他 | 58 | 官方页面待详情核验 |
-| 上海国茂控股 | [• 上海航运交易所面向社会公开招聘](https://www.gzw.sh.gov.cn/shgzw_xxgk_cqzp/20261015/c8c5898d9d2842b2aeb6f116aa921e6c.html) | 上海 | 其他 | 58 | 官方页面待详情核验 |
-| 上海国茂控股 | [• 上海银行2027届校园招聘启动](https://www.gzw.sh.gov.cn/shgzw_xxgk_cqzp/20260923/e103427cc6554ce6b2be0ea7b0c87260.html) | 上海 | 其他 | 58 | 官方页面待详情核验 |
+| 上海国际能源交易中心 | [• “骐骥秋实”上海国资国企2027届高校毕业生校园招聘正式启动！](https://www.gzw.sh.gov.cn/shgzw_xxgk_cqzp/20260928/09a41773660b4173a2274afc4865342d.html) | 上海 | 其他 | 58 | 官方页面待详情核验 |
+| 上海国际能源交易中心 | [• 上海交易集团2027届校园招聘启动](https://www.gzw.sh.gov.cn/shgzw_xxgk_cqzp/20260930/302bbf482c784c10a728c69c0e429c6f.html) | 上海 | 其他 | 58 | 官方页面待详情核验 |
+| 上海国际能源交易中心 | [• 上海国茂控股有限公司社会招聘启动](https://www.gzw.sh.gov.cn/shgzw_xxgk_cqzp/20261109/adad2bdfbccc42618ddf284ff1f466d8.html) | 上海 | 其他 | 58 | 官方页面待详情核验 |
+| 上海国际能源交易中心 | [• 上海城投集团2027年招聘正式启动](https://www.gzw.sh.gov.cn/shgzw_xxgk_cqzp/20261021/ad91813c97e348c6857ca35d0b375eb9.html) | 上海 | 其他 | 58 | 官方页面待详情核验 |
+| 上海国际能源交易中心 | [• 上海航运交易所面向社会公开招聘](https://www.gzw.sh.gov.cn/shgzw_xxgk_cqzp/20261015/c8c5898d9d2842b2aeb6f116aa921e6c.html) | 上海 | 其他 | 58 | 官方页面待详情核验 |
+| 上海国际能源交易中心 | [• 上海银行2027届校园招聘启动](https://www.gzw.sh.gov.cn/shgzw_xxgk_cqzp/20260923/e103427cc6554ce6b2be0ea7b0c87260.html) | 上海 | 其他 | 58 | 官方页面待详情核验 |
 | 上海城投 | [• 上海城投集团2027年招聘正式启动](https://www.gzw.sh.gov.cn/shgzw_xxgk_cqzp/20261021/ad91813c97e348c6857ca35d0b375eb9.html) | 上海 | 其他 | 58 | 官方页面待详情核验 |
 | 上海银行 | [• 上海银行2027届校园招聘启动](https://www.gzw.sh.gov.cn/shgzw_xxgk_cqzp/20260923/e103427cc6554ce6b2be0ea7b0c87260.html) | 上海 | 其他 | 58 | 官方页面待详情核验 |
-| 2027 APAC Graduate Programme – RISK – Ho | [2027 APAC Graduate Programme – RISK – Hong Kong](https://group.bnpparibas/en/careers/job-offer/2027-apac-graduate-programme-risk-hong-kong) | 香港 | 其他 | 57 | 搜索线索，需回官方核验 |
-| 2027 APAC Graduate Programme – RISK – Ho | [2027 APAC Graduate Programme – RISK – Hong Kong - CIB Early Career](/go/v1/AaJzKNH1e-JfaydY2AGUc7n87osZb1Rem8wjCyLJhErlgHznSqKefcI1T58lgEBp0kYLHbrOWRUSQli8IsoWX9end95XbcnljblyzelJiNTonsHksKBnkAzb9LP5UPZOxHMocJwwyhXg1hvukyHTz-gerzZN38Ka-nykYD3JkQKCmCMtaD32dcZ5LKX8A4gq2D5kMuQsXhOL__BTyPSJtjLDfuNmrzurtMoFzgAsxQ7itrjpAGzFPmARu4CCPm5B9c0B) | 香港 | 其他 | 57 | 搜索线索，需回官方核验 |
-| Job offer | [Job offer 2027 APAC Graduate Programme – RISK – Hong Kong - BNP Paribas](/go/v1/AaJzKNH1e-JfaydY2AGUc7n87osZb1Rem8wjCyLJgIJlC949PA_jWEppa14t30sZdodF3kq1OLsxDLrThr86Lbt82Ccnxb1ZSdOlS4THr-uqg8CPJaY7yafLnoQWiQ-NXZ3kxx1GFFdJoT0F3x6s40Pb3JfZ8913LS6GkUODhCEV9H_uDjqiUmyR4hU3Y2gWLbMuNZeSKY1kVVO6Tv7A-OKRmK-18z1zVIqAAg1PLRj7yPp5Xk_UEsz9ivtTy9CAScGTo0KfOmZGSe0N) | 香港 | 其他 | 57 | 搜索线索，需回官方核验 |
-| 27届毕业生 | [27届毕业生，2027届校招已开始_招聘_岗位_核心](/go/v1/AczijDSRpd6maydY2AGV4aQpiK420ym1osPdgDABhHGV7nf09DjF3rCo_wYbKwjsbmws0nhayiktiwGCgnz2JuzYhnBl8UApG3NBp_GcesI3yzbSoFKoe9PyaDSkkToBT63aOt9Qc6PWsySjDv2xCgoRFO3wwPCYiOYhiB9QjnP_oAPl7zUGpFxCbRqtHcdZdP7ohGNl-lphK_Sz6w8) | 上海/北京 | 其他 | 54 | 搜索线索，需回官方核验 |
-| “骐骥秋实”上海国资国企 | [“骐骥秋实”上海国资国企2027届高校毕业生校园招聘正式启动！](https://www.gzw.sh.gov.cn/shgzw_xxgk_cqzp/20260928/09a41773660b4173a2274afc4865342d.html) | 上海 | 其他 | 54 | 搜索线索，需回官方核验 |
-| 上实集团 | [上实集团2027届校园招聘启动_国企招聘](https://www.gzw.sh.gov.cn/shgzw_xxgk_cqzp/20260917/d619a4aeec8a4e898b0d9cb87ec2a5fb.html) | 上海 | 其他 | 54 | 搜索线索，需回官方核验 |
-| 上海交易集团 | [上海交易集团2027届校园招聘启动_国企招聘](https://www.gzw.sh.gov.cn/shgzw_xxgk_cqzp/20260930/302bbf482c784c10a728c69c0e429c6f.html) | 上海 | 其他 | 54 | 搜索线索，需回官方核验 |
-| 上海国企 | [上海国企2027届校招开启！推出1250个岗位、逾万个用人需求](https://cj.sina.com.cn/articles/view/2010666107/77d8547b02001kc46) | 上海 | 其他 | 54 | 搜索线索，需回官方核验 |
-| 刚刚！上海国资国企 | [刚刚！上海国资国企2027届校园招聘正式启动！1250个岗位、10499个用人...](https://www.sohu.com/a/1081889034_121123998) | 上海 | 其他 | 54 | 搜索线索，需回官方核验 |
+| 申通地铁集团 | [• “骐骥秋实”上海国资国企2027届高校毕业生校园招聘正式启动！](https://www.gzw.sh.gov.cn/shgzw_xxgk_cqzp/20260928/09a41773660b4173a2274afc4865342d.html) | 上海 | 其他 | 58 | 官方页面待详情核验 |
+| 申通地铁集团 | [• 上海交易集团2027届校园招聘启动](https://www.gzw.sh.gov.cn/shgzw_xxgk_cqzp/20260930/302bbf482c784c10a728c69c0e429c6f.html) | 上海 | 其他 | 58 | 官方页面待详情核验 |
+| 申通地铁集团 | [• 上海国茂控股有限公司社会招聘启动](https://www.gzw.sh.gov.cn/shgzw_xxgk_cqzp/20261109/adad2bdfbccc42618ddf284ff1f466d8.html) | 上海 | 其他 | 58 | 官方页面待详情核验 |
+| 申通地铁集团 | [• 上海城投集团2027年招聘正式启动](https://www.gzw.sh.gov.cn/shgzw_xxgk_cqzp/20261021/ad91813c97e348c6857ca35d0b375eb9.html) | 上海 | 其他 | 58 | 官方页面待详情核验 |
+| 申通地铁集团 | [• 上海航运交易所面向社会公开招聘](https://www.gzw.sh.gov.cn/shgzw_xxgk_cqzp/20261015/c8c5898d9d2842b2aeb6f116aa921e6c.html) | 上海 | 其他 | 58 | 官方页面待详情核验 |
+| 申通地铁集团 | [• 上海银行2027届校园招聘启动](https://www.gzw.sh.gov.cn/shgzw_xxgk_cqzp/20260923/e103427cc6554ce6b2be0ea7b0c87260.html) | 上海 | 其他 | 58 | 官方页面待详情核验 |
+| Coinbase | [Sales Intern](https://www.coinbase.com/careers/positions/8187551?gh_jid=8187551) | Hybrid - New York, NY | AI/Agent | 53 | 官方ATS |
+| Airwallex空中云汇 | [Associate GTM Partnerships Manager](https://careers.airwallex.com/job/eb5e2e34-538f-4cad-a1b8-82c260c2ff6f/associate-gtm-partnerships-manager/) | 香港 | 运营策略 | 50 | 官方职位页可访问；非明确校招 |
+| Airwallex空中云汇 | [Transaction Monitoring Senior Analyst](https://careers.airwallex.com/job/974fc2b2-a016-443a-a6f0-d351fae48cc7/transaction-monitoring-senior-analyst/) | 上海 | 合规/AML | 45 | 官方职位页可访问；高级岗，不按应届岗推荐 |
+| Coinbase | [Accounting Intern](https://www.coinbase.com/careers/positions/8173991?gh_jid=8173991) | Hybrid - New York, NY | 数据分析/AI/Agent | 45 | 官方ATS |
+| Coinbase | [Associate Product Manager Intern](https://www.coinbase.com/careers/positions/8168322?gh_jid=8168322) | Hybrid - San Francisco, CA | 产品经理/AI/Agent | 45 | 官方ATS |
+| Coinbase | [Chief of Staff, CTO](https://www.coinbase.com/careers/positions/8393768?gh_jid=8393768) | Remote - USA | AI/Agent | 45 | 官方ATS |
+| Coinbase | [Communications Generalist](https://www.coinbase.com/careers/positions/8386363?gh_jid=8386363) | Remote - USA | 金融科技/AI/Agent | 45 | 官方ATS |
+| Coinbase | [Complaints Analyst III](https://www.coinbase.com/careers/positions/8289787?gh_jid=8289787) | London, UK | 金融科技/AI/Agent | 45 | 官方ATS |
+| Coinbase | [Customer Support Specialist II](https://www.coinbase.com/careers/positions/8160097?gh_jid=8160097) | Manila, Philippines | AI/Agent | 45 | 官方ATS |
+| Coinbase | [Customer Support Specialist ll](https://www.coinbase.com/careers/positions/8346064?gh_jid=8346064) | Manila, Philippines | AI/Agent | 45 | 官方ATS |
+| Coinbase | [Customer Support Specialist ll](https://www.coinbase.com/careers/positions/8334387?gh_jid=8334387) | Manila, Philippines | AI/Agent | 45 | 官方ATS |
+| Coinbase | [Customer Support Specialist ll](https://www.coinbase.com/careers/positions/8337029?gh_jid=8337029) | Manila, Philippines | 金融科技/AI/Agent | 45 | 官方ATS |
+| Coinbase | [Cyber Defense & Response Engineer](https://www.coinbase.com/careers/positions/8439388?gh_jid=8439388) | Remote - USA | AI/Agent | 45 | 官方ATS |
+| Coinbase | [Data Analytics Engineer](https://www.coinbase.com/careers/positions/8447396?gh_jid=8447396) | Remote - USA | 数据分析/AI/Agent | 45 | 官方ATS |
+| Coinbase | [Derivative Sales Associate](https://www.coinbase.com/careers/positions/7676009?gh_jid=7676009) | Remote - USA | 产品经理/金融科技/AI/Agent | 45 | 官方ATS |
+| Coinbase | [Forward Deployed Engineer Intern (HR Technology)](https://www.coinbase.com/careers/positions/8175510?gh_jid=8175510) | Hybrid - New York, NY | AI/Agent | 45 | 官方ATS |
+| Coinbase | [IT Support Engineer](https://www.coinbase.com/careers/positions/8350017?gh_jid=8350017) | London, UK | AI/Agent | 45 | 官方ATS |
+| Coinbase | [Inbound Specialist II, Premium & Wealth](https://www.coinbase.com/careers/positions/8499597?gh_jid=8499597) | Charlotte, NC | 金融科技/AI/Agent | 45 | 官方ATS |
 
 ## 新发现公司（待纳入公司池）
 | 公司 | 触发岗位/公告 | 地点 | 来源 | 核验动作 |
 |---|---|---|---|---|
-| 上海2027届秋招信息差｜校招公司名单·提前批·实习招聘企业库（每日更新） | [上海2027届秋招信息差｜校招公司名单·提前批·实习招聘企业库（每日更新） / AI简历姬](/go/v1/AczijDSRpd6maydY2AGV4aQpiK420ym1osPdgDABgNxaYuxMbDSB5wF7uYmceUQ3YxVuTe56plXz7QdiaaI11mGavb9lA3Vi47vs7ZrpcH2hwZ4CsLr8yHoWHAwzKYxzOBMFyFhotDhlZv5oa1LZEqq5FveQP0QhyO2deup4NKcTltjSm9XpOEK14LPmpDL4S3_Abd4xX7GM4phbSaX-vZoAOqZ-KQ_ZnwF0077CdLNJLb6lVv_Fxt_014uZVqbmMCLGJZkI) | 上海/北京 | 公共Web搜索-官网与提前批 | 核验公司性质、地点与官方招聘入口后加入 companies.yaml |
-| GitHub - sherlockfrog/ | [GitHub - sherlockfrog/2027-campus-jobs-daily: 2027届秋招/春招/央国企/银行/大厂实习每日自动更新校招汇总表 · GitHub](/go/v1/AbZmxM6F13SgaydY2AED4fTkplpKGQgawZLwSSfLiB0kQgEJa0lVb826SvKNc2YiwGpMPkTKoVfqWt6NRl39QP3_usH_0psY0boPdEL83567TGIKMnlYn5GnX0ybQ_IAcACZS70m_Zfhtt_QckkaktUyNdBBbWz6k9AqsOJP4b3oYaYdFDs4TQHzHDP_o_sHcazm8HSnD2vdh-mNT_A4JgBYNQX9-O3mDg) | 上海/北京 | 公共Web搜索-官网与提前批 | 核验公司性质、地点与官方招聘入口后加入 companies.yaml |
-| 上海嘉银金融科技股份有限公司 | [上海嘉银金融科技股份有限公司2027届秋招宣讲会_应届生求职网](/go/v1/AbZmxM6F13SgaydY2AED4fTkplpKGQgawZLwSSfLgd1PmSAGp5mCBq02_nm44yl95yx4VG8FA4DHyYODTnAo2GmILpl5m1WZZzKvk8QouXIb6U219tRKjK4WVzq-Oi7saZ69C3DsRFEHVS8qILc3E-kpQtxtTgGJK7tC4DC5xlQvGpCH30QpPdSI1tBK-LeTFKw_RhknB_h4Wine3P220XS0ZGDADQ) | 上海 | 公共Web搜索-官网与提前批 | 核验公司性质、地点与官方招聘入口后加入 companies.yaml |
-| 27届 | [27届秋招提前批大批量开启！互联网 / 央国企 / 金融 / 外企最新招聘信息整理 - 知乎](/go/v1/AczijDSRpd6maydY2AGV4aQpiK420ym1osPdgDABiXIGM0jUQclZ7cqM-XvyeV-mZgYccwx4CkKSXso_o91Z40zvS-HuqWJji87M8iS8ZrBf5ZVpSVuQfUBlSQGvloysVYcQDfAoZKIrnSmmPlAV_tB-R1xgAqOGFtAWc_iXGjYVvzTB4a0VO8wv755I59f8ZiwSLNdHqP3Dbi2DohNUTraTBg) | 上海/深圳 | 公共Web搜索-官网与提前批 | 核验公司性质、地点与官方招聘入口后加入 companies.yaml |
-| GitHub - jinliqiuzhi/ | [GitHub - jinliqiuzhi/2027-Data-Internship: 2027 数据实习岗位清单，每日自动更新 / 锦鲤求职 · GitHub](/go/v1/AczijDSRpd6maydY2AGV4aQpiK420ym1osPdgDABjDyB2VL_YAAFo9Q0PZ_4px13gWlcyNTiqgx9G9FoDHHcTccJh1oy4OenMTNM1Dznl4yHlGPtkeyZEp1OB6-rjusOUftjQMOuFihCu2yJ6I9gRU2fBAEMpXWhnZk_MKBJ9EbfWynoeZtaMvFk2mVSwXk3O41XW57ortwFi9-CWzymPz7HPOozDQ) | 上海 | 公共Web搜索-官网与提前批 | 核验公司性质、地点与官方招聘入口后加入 companies.yaml |
-| 实习生招聘 - 小红书校园招聘 | [实习生招聘 - 小红书校园招聘](https://job.xiaohongshu.com/campus/intern/position/21785) | 上海 | 公共Web搜索-官网与提前批 | 核验公司性质、地点与官方招聘入口后加入 companies.yaml |
-| BlackRock hiring [Closing Soon!] | [BlackRock hiring [Closing Soon!] 2027 Full-Time Graduate ...](https://www.linkedin.com/jobs/view/2027-full-time-graduate-analyst-program-–-fintech-platform-aladdin-data-at-blackrock-4457748013) | 待识别 | 公共Web搜索-官网与提前批 | 核验公司性质、地点与官方招聘入口后加入 companies.yaml |
-| 合思2027届校招投递指南：简历准备与岗位解析_HI简历 | [合思2027届校招投递指南：简历准备与岗位解析_HI简历](/go/v1/AczijDSRpd6maydY2AGV4aQpiK420ym1osPdgDABkcHfk2jcacotoJDD-QulNx_X03GKLO-M1TCb7IV_3fn40H-lM8z7q5OagwagmWS4ViZufL81O1211Zf4xSs5ypIvv_8sAMUuB5qLhIK8LuT3fmx3j5SeRXR7yATbOuMD8lXWXpeZdIyKlwlwhGm7Y74OpCBG1DYybTxAbBVRP_N0qviR2zoZV3QXd90mqTYC) | 待识别 | 公共Web搜索-官网与提前批 | 核验公司性质、地点与官方招聘入口后加入 companies.yaml |
-| GitHub - sherlockfrog/ | [GitHub - sherlockfrog/2027-campus-jobs-daily: 2027届秋招/春招/央国企/银行/大厂实习每日自动更新校招汇总表 · GitHub](/go/v1/AczijDSRpd6maydY2AGV4aQpiK420ym1osPdgDABh1wls7YP21P90pDctfw1un6wemMvIG7hmmGAfMjm-PidgbevMu0lIQO_bva4T2DvxG3Cms8U2v-v_LVe7RJqPX-PsEq058XzbFVVch71jOLqIOBhJqXvsj-9jF5kRMQIMsuNcd9O3Vkb8oFEBKy_KaIXj9TgSix6aEvQD9to_1_6I2xkJJcHiZzdCA) | 上海/北京 | 公共Web搜索-官网与提前批 | 核验公司性质、地点与官方招聘入口后加入 companies.yaml |
-| 中金所数据有限公司 | [中金所数据有限公司招聘：2027届校园招聘（秋招）｜数字化开发岗等多个岗位｜岗来](/go/v1/AbZmxM6F13SgaydY2AED4fTkplpKGQgawZLwSSfLit8zzzmaYKmSsFwgqwYdBFaqtMhqYt08eCaAZ7U6_IT8v-sq-arXPAg_pu4EQB1BGaZ1s4bHKwX80SNYfqIGV62LuPR_zJC3eIJyNm8zSLKgSrhC1wWFjXwJBwOuBxwpym8PVSmVcGw1Qt-47YsEJPRrlAk9_fZxHXLihdiCv2TXT7PvBHNUWqJWPrfvQihWNbI3QAw) | 上海 | 公共Web搜索-官网与提前批 | 核验公司性质、地点与官方招聘入口后加入 companies.yaml |
 | >国企 | [>国企招聘](https://www.gzw.sh.gov.cn/shgzw_xxgk_cqzp/index.html) | 上海 | 上海国资委国企招聘 | 核验公司性质、地点与官方招聘入口后加入 companies.yaml |
 | • “骐骥秋实”上海国资国企 | [• “骐骥秋实”上海国资国企2027届高校毕业生校园招聘正式启动！](https://www.gzw.sh.gov.cn/shgzw_xxgk_cqzp/20260928/09a41773660b4173a2274afc4865342d.html) | 上海 | 上海国资委国企招聘 | 核验公司性质、地点与官方招聘入口后加入 companies.yaml |
 | • 上海交易集团 | [• 上海交易集团2027届校园招聘启动](https://www.gzw.sh.gov.cn/shgzw_xxgk_cqzp/20260930/302bbf482c784c10a728c69c0e429c6f.html) | 上海 | 上海国资委国企招聘 | 核验公司性质、地点与官方招聘入口后加入 companies.yaml |
@@ -144,19 +113,11 @@
 | • 申迪集团 | [• 申迪集团2027届秋季校园招聘启动](https://www.gzw.sh.gov.cn/shgzw_xxgk_cqzp/20261015/ca95891f765b468cad460a89ddcc8335.html) | 上海 | 上海国资委国企招聘 | 核验公司性质、地点与官方招聘入口后加入 companies.yaml |
 | • 百联股份 | [• 百联股份2027届校园招聘启动](https://www.gzw.sh.gov.cn/shgzw_xxgk_cqzp/20260928/9b6cfb42022744aca1e8fff43b5687e1.html) | 上海 | 上海国资委国企招聘 | 核验公司性质、地点与官方招聘入口后加入 companies.yaml |
 | • 锦江国际集团 | [• 锦江国际集团2027届校园招聘启动](https://www.gzw.sh.gov.cn/shgzw_xxgk_cqzp/20260920/61090291975a47489f04a4ff03d6151d.html) | 上海 | 上海国资委国企招聘 | 核验公司性质、地点与官方招聘入口后加入 companies.yaml |
-| 2027 APAC Graduate Programme – RISK – Ho | [2027 APAC Graduate Programme – RISK – Hong Kong](https://group.bnpparibas/en/careers/job-offer/2027-apac-graduate-programme-risk-hong-kong) | 香港 | 公共Web搜索-官网与提前批 | 核验公司性质、地点与官方招聘入口后加入 companies.yaml |
-| 2027 APAC Graduate Programme – RISK – Ho | [2027 APAC Graduate Programme – RISK – Hong Kong - CIB Early Career](/go/v1/AaJzKNH1e-JfaydY2AGUc7n87osZb1Rem8wjCyLJhErlgHznSqKefcI1T58lgEBp0kYLHbrOWRUSQli8IsoWX9end95XbcnljblyzelJiNTonsHksKBnkAzb9LP5UPZOxHMocJwwyhXg1hvukyHTz-gerzZN38Ka-nykYD3JkQKCmCMtaD32dcZ5LKX8A4gq2D5kMuQsXhOL__BTyPSJtjLDfuNmrzurtMoFzgAsxQ7itrjpAGzFPmARu4CCPm5B9c0B) | 香港 | 公共Web搜索-官网与提前批 | 核验公司性质、地点与官方招聘入口后加入 companies.yaml |
-| Job offer | [Job offer 2027 APAC Graduate Programme – RISK – Hong Kong - BNP Paribas](/go/v1/AaJzKNH1e-JfaydY2AGUc7n87osZb1Rem8wjCyLJgIJlC949PA_jWEppa14t30sZdodF3kq1OLsxDLrThr86Lbt82Ccnxb1ZSdOlS4THr-uqg8CPJaY7yafLnoQWiQ-NXZ3kxx1GFFdJoT0F3x6s40Pb3JfZ8913LS6GkUODhCEV9H_uDjqiUmyR4hU3Y2gWLbMuNZeSKY1kVVO6Tv7A-OKRmK-18z1zVIqAAg1PLRj7yPp5Xk_UEsz9ivtTy9CAScGTo0KfOmZGSe0N) | 香港 | 公共Web搜索-官网与提前批 | 核验公司性质、地点与官方招聘入口后加入 companies.yaml |
-| 27届毕业生 | [27届毕业生，2027届校招已开始_招聘_岗位_核心](/go/v1/AczijDSRpd6maydY2AGV4aQpiK420ym1osPdgDABhHGV7nf09DjF3rCo_wYbKwjsbmws0nhayiktiwGCgnz2JuzYhnBl8UApG3NBp_GcesI3yzbSoFKoe9PyaDSkkToBT63aOt9Qc6PWsySjDv2xCgoRFO3wwPCYiOYhiB9QjnP_oAPl7zUGpFxCbRqtHcdZdP7ohGNl-lphK_Sz6w8) | 上海/北京 | 公共Web搜索-官网与提前批 | 核验公司性质、地点与官方招聘入口后加入 companies.yaml |
-| “骐骥秋实”上海国资国企 | [“骐骥秋实”上海国资国企2027届高校毕业生校园招聘正式启动！](https://www.gzw.sh.gov.cn/shgzw_xxgk_cqzp/20260928/09a41773660b4173a2274afc4865342d.html) | 上海 | 公共Web搜索-官网与提前批 | 核验公司性质、地点与官方招聘入口后加入 companies.yaml |
-| 上实集团 | [上实集团2027届校园招聘启动_国企招聘](https://www.gzw.sh.gov.cn/shgzw_xxgk_cqzp/20260917/d619a4aeec8a4e898b0d9cb87ec2a5fb.html) | 上海 | 公共Web搜索-官网与提前批 | 核验公司性质、地点与官方招聘入口后加入 companies.yaml |
-| 上海交易集团 | [上海交易集团2027届校园招聘启动_国企招聘](https://www.gzw.sh.gov.cn/shgzw_xxgk_cqzp/20260930/302bbf482c784c10a728c69c0e429c6f.html) | 上海 | 公共Web搜索-官网与提前批 | 核验公司性质、地点与官方招聘入口后加入 companies.yaml |
-| 上海国企 | [上海国企2027届校招开启！推出1250个岗位、逾万个用人需求](https://cj.sina.com.cn/articles/view/2010666107/77d8547b02001kc46) | 上海 | 公共Web搜索-官网与提前批 | 核验公司性质、地点与官方招聘入口后加入 companies.yaml |
 
 ## 数据源健康
 | 数据源 | 状态 | 抓取数 | 详情 |
 |---|---|---:|---|
-| 公司池官方招聘页轮询 | partial | 103 | Scanned 17 official pages: 6 ok, 5 empty/partial, 6 failed; rotation bucket 0/7 |
+| 公司池官方招聘页轮询 | partial | 87 | Scanned 21 official pages: 9 ok, 4 empty/partial, 8 failed; rotation bucket 1/7 |
 | Airwallex官方职位 | ok | 3 | HTTP 200; extracted 3 candidate links |
 | 上海国资委国企招聘 | ok | 15 | HTTP 200; extracted 15 candidate links |
 | 中国银联招聘官网 | error | 0 | ConnectionError: HTTPSConnectionPool(host='career.unionpay.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host='career.unionpay.com', port=443): Failed to resolve 'career.unionpay.com' ([Errno -2] Name or service not known)")) |
@@ -166,7 +127,7 @@
 | SUNRATE招聘官网 | ok | 3 | HTTP 200; extracted 3 candidate links |
 | ZA Bank招聘官网 | error | 0 | ConnectionError: HTTPSConnectionPool(host='careers.za.group', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host='careers.za.group', port=443): Failed to resolve 'careers.za.group' ([Errno -2] Name or service not known)")) |
 | Coinbase官方ATS | ok | 221 | Greenhouse board=coinbase |
-| 公共Web搜索-官网与提前批 | ok | 57 | Public web search completed |
+| 公共Web搜索-官网与提前批 | blocked | 0 | DDGSException: No results found. |
 | 实习僧Skill本地导出 | blocked | 0 | Waiting for local export: data/external/shixiseng_jobs.csv |
 
 ## 筛选规则
